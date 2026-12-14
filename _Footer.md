@@ -1,0 +1,1 @@
+**Avarwand Pouly** · Freeware by Avarwand Software · 📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com) · [Releases](https://github.com/avarwand/Pouly/releases) · [License](License) · © 2026 Avarwand. All rights reserved.
